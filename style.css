@@ -1,0 +1,88 @@
+/* CSS styles */
+header{
+  background-image: url("https://images.delfi.ee/media-api-image-cropper/v1/16770bf0-c415-11eb-a12c-5f6f02be79a1.jpg?noup&w=1200&h=711&ch=0.8841&cw=1&cx=0&cy=0&r=16:9");
+  background-size: cover;
+  height:600px;
+  color:white;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items:center;
+}
+button{
+  width:200px;
+  height:30px;
+  border-radius:30px;
+  background-color:aqua;
+  cursor: pointer;
+}
+nav{
+  background-color:aqua;
+  width:100%;
+  height:50px;
+  display:flex;
+  flex-direction: row;
+  align-items: center;
+  position: relative;
+  justify-content: center;
+}
+h2{
+  position:absolute;
+  left:0;
+}
+ul{
+ display:flex;
+  list-style:none;
+  gap:10px;
+}
+a{
+  text-decoration:none;
+}
+main{
+  width:100%;
+  height:200px;
+  background-color:lightgray;
+  padding:20px;
+  display:flex;
+}
+section{
+  width:100%;
+  height:400px;
+  padding:20px;
+  background-color:gray;
+}
+.gap{
+  color:white;
+  text-align: center;
+}
+img{
+  width:300px;
+  height:200px;
+}
+.matn{
+  text-align:center;
+}
+.form{
+  width:200px;
+  height:180px;
+}
+.p{
+ text-align:center;
+  color:white
+}
+footer{
+  width:100%;
+  height:100px;
+  padding:20px;
+  background-color: aqua;
+  display:flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items:center;
+  gap:20px;
+}
+.rasm{
+  width:50px;
+  height:40px;
+  border-radius:30px;
+}
